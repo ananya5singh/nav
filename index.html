@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            height: 50px;
+            width: 100%;
+            background-color: rgb(72, 218, 244);
+            display: flex;
+            column-gap: 200px;
+
+
+        }
+
+        .navbar a {
+            width:80px;
+            padding-top: 15px;
+            margin-left: 40px;
+            text-decoration: none;
+            text-transform: capitalize;
+            text-align: center;
+        }
+
+        .navbar a:hover {
+
+            background: gray;
+            color: white;
+            border-radius: 19px;
+            text-align: center;
+        }
+        #first:hover{
+            background: rgb(234, 243, 175);
+            color:black;
+        }
+         #second:hover{
+            background: rgb(142, 239, 186);
+            color: black;
+        }
+
+        .hero {
+            height: 100vh;
+            width: 100%;
+        }
+
+        .hero img {
+            background-size: contain;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="" id="first">home</a>
+        <a href="" >about</a>
+        <a href="" class="first">gallery</a>
+        <a href="" id="second">services</a>
+        <a href="">sign in</a>
+
+    </div>
+    <div class="hero">
+        <img src="hero.png" alt="">
+    </div>
+</body>
+
+</html>
